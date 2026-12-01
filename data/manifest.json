@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-01T11:13:28.415Z",
-  "productCount": 27655,
+  "generatedAt": "2026-12-01T22:30:53.146Z",
+  "productCount": 28046,
   "file": "products.json",
-  "sha256": "e097a99e8ea5d54f7debb0f8618b475317d486d0ba9deb6f8b4b0b5324948c1c",
+  "sha256": "77f4f586e150ac065c1506f271f580b6b1e129751468ea5db2af1fbce0f92cf7",
   "source": "https://susbolaget.emrik.org/v1/products",
   "duplicateRowsRemoved": 0,
   "conflictingDuplicateRows": 0
